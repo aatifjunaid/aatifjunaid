@@ -4,9 +4,8 @@ Electronics & Communication Engineering graduate (B.Tech, NSUT).
 My engineering background is in RTL design, processor architecture, verification and signal processing/ML.
 
 ## Research
-
 **Beyond Ideal Channels: Fading Robustness of Hybrid Knowledge–Data-Driven Modulation Classification with Randomised-Channel Training** | B.Tech Project (BTP), NSUT | MATLAB, Python, Deep Learning
-* Paper in preparation.*
+    *Paper in preparation.*
 
 - Tested the hybrid (HKDD) modulation classifier under simulated Rayleigh/Rician multipath fading on a 12-class task. It had only been evaluated on channels without fading, and its accuracy drops from 92.1% to 30.0% under three-path Rayleigh fading.
 - Proposed per-frame randomised-channel training (random multipath, line-of-sight strength and Doppler for every frame). It adds 13–23 points on unseen Doppler channels at a cost of about 3 points on benign channels.
@@ -14,8 +13,8 @@ My engineering background is in RTL design, processor architecture, verification
 - With randomised training, HKDD outperforms both IEEE baselines by 3.7–12.2 points under Doppler.
 - A Transformer I/Q branch adds no robustness, and 20 of the 228 handcrafted features suffice in the hybrid model.
 - Long delay spread remains unsolved (all models reach at most 38%).
-## Projects
 
+## Projects
 **Sales and Delivery Dashboard** | Power BI, DAX
 - Built an interactive dashboard on retail (Superstore) order data covering 4,922 orders, tracking sales and delivery KPIs by region, category and month.
 
@@ -37,7 +36,6 @@ My engineering background is in RTL design, processor architecture, verification
 **Other:** ChargeNow (EV slot finder, Flask) · WhatsApp Sentiment Analyzer (Scikit-learn, Streamlit) · PDF Summarizer with Q&A (NLP, built at NTPC)
 
 ## Skills
-
 - **Analytics:** Power BI, DAX
 - **Hardware:** Verilog, SystemVerilog, SVA, constrained-random verification, functional coverage, Yosys, Xcelium, Icarus Verilog
 - **Programming:** Python, C/C++, Tcl, MATLAB
@@ -45,6 +43,5 @@ My engineering background is in RTL design, processor architecture, verification
 - **Tools:** Git, GitHub, LTSpice, Arduino
 
 ## Experience
-
 - Summer Intern, BHEL, Noida (Jun–Jul 2026)
 - Summer Intern/Trainee, NTPC Limited, Noida (Jun–Jul 2025)
