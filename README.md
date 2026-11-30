@@ -27,7 +27,7 @@ My engineering background is in RTL design, processor architecture, verification
 **Blind Assistance Wearable Device** | Arduino, C++
 - Wearable obstacle and elevation-change detector using dual ultrasonic sensors and 5 priority-based buzzer alerts.
 
-**Other:** [ChargeNow](#) (EV slot finder, Flask) · [WhatsApp Sentiment Analyzer](#) (Scikit-learn, Streamlit) · PDF Summarizer with Q&A (NLP, built at NTPC)
+**Other:** ChargeNow (EV slot finder, Flask) · WhatsApp Sentiment Analyzer (Scikit-learn, Streamlit) · PDF Summarizer with Q&A (NLP, built at NTPC)
 
 ## Skills
 
