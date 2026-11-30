@@ -4,10 +4,7 @@ Electronics & Communication Engineering graduate (B.Tech, NSUT).
 My engineering background is in RTL design, processor architecture, verification and signal processing/ML.
 
 ## Research
-**Beyond Ideal Channels: Fading Robustness of Hybrid Knowledge–Data-Driven Modulation Classification with Randomised-Channel Training** | B.Tech Project (BTP), NSUT | MATLAB, Python, Deep Learning
-    
-    *Paper in preparation.*
-
+**Beyond Ideal Channels: Fading Robustness of Hybrid Knowledge–Data-Driven Modulation Classification with Randomised-Channel Training** | B.Tech Project (BTP), NSUT | MATLAB, Python, Deep Learning | *Paper in preparation.*
 - Tested the hybrid (HKDD) modulation classifier under simulated Rayleigh/Rician multipath fading on a 12-class task. It had only been evaluated on channels without fading, and its accuracy drops from 92.1% to 30.0% under three-path Rayleigh fading.
 - Proposed per-frame randomised-channel training (random multipath, line-of-sight strength and Doppler for every frame). It adds 13–23 points on unseen Doppler channels at a cost of about 3 points on benign channels.
 - The gain holds across six architectures, including re-implemented MCLDNN and PET-CGDNN, each validated to within 0.5 points of its published accuracy.
